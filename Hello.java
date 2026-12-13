@@ -1,10 +1,5 @@
-stage('Compile') {
-    steps {
-        sh 'javac src/Hello.java'
-    }
-}
-stage('Execute') {
-    steps {
-        sh 'java -cp src Hello'
+public class Hello {
+    public static void main(String[] args) {
+        System.out.println("Hello from Jenkins CI/CD Pipeline!");
     }
 }
