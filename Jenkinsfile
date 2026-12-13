@@ -1,23 +1,28 @@
 pipeline {
     agent any
-
-    stages {
-        stage('Clone') {
-            steps {
-                echo 'Code cloned successfully'
+    stages{
+        stage('Clone'){
+            steps{
+                git branch : 'main' ,
+                url : 'https://github.com/PURNA-7/cicd.git'
             }
         }
-
-        stage('Compile') {
-            steps {
-                sh 'javac src/Hello.java'
+        stage('Build'){
+            steps{
+                sh 'javac Hello.java'
+                echo 'Bulid sucessfully'
             }
         }
-
-        stage('Execute') {
-            steps {
-                sh 'java -cp src Hello'
+        stage('run'){
+            steps{
+                sh 'java Hello'
+                echo 'Excutes sucessfully'
+            }
+        }
+        stage('completed'){
+            steps{
+                echo 'Completed the grovy script in declarative pipe line'
             }
         }
     }
-}
+}\
