@@ -1,0 +1,17 @@
+{ (Clone)
+[Pipeline] git
+The recommended git tool is: NONE
+No credentials specified
+Cloning the remote Git repository
+Cloning repository https://github.com/PURNA-7/cicd.git
+ > git init /var/lib/jenkins/workspace/CICD # timeout=10
+Fetching upstream changes from https://github.com/PURNA-7/cicd.git
+ > git --version # timeout=10
+ > git --version # 'git version 2.53.0'
+ > git fetch --tags --force --progress -- https://github.com/PURNA-7/cicd.git +refs/heads/*:refs/remotes/origin/* # timeout=10
+ > git config remote.origin.url https://github.com/PURNA-7/cicd.git # timeout=10
+ > git config --add remote.origin.fetch +refs/heads/*:refs/remotes/origin/* # timeout=10
+Avoid second fetch
+ > git rev-parse refs/remotes/origin/ma
+
+
